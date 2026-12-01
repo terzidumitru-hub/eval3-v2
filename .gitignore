@@ -1,0 +1,4 @@
+*.bak
+!important.bak
+dist/
+parole.env
