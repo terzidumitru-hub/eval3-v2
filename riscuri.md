@@ -1,1 +1,2 @@
 # Registru de riscuri
+EROARE
